@@ -93,7 +93,7 @@ View(query_result3$results)
 query4 <- "
 PREFIX crohn_o: <http://crohn_ontologia.um.es/>
   
-  SELECT DISTINCT ?drug ?process
+  SELECT DISTINCT ?drug ?process ?protein
 WHERE {
   ?drug crohn_o:drugInhibits ?protein .
   ?protein crohn_o:participatesIn ?process
