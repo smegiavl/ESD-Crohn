@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:ns0="http://w3.org/2000/01/rdf-schema#"
+         xmlns:ns1="http://crohn_ontologia.um.es/"
+         xmlns:ns2="http://purl.uniprot.org/core/"
+         xmlns:owl="http://www.w3.org/2002/07/owl#">
+
+  <rdf:Description rdf:about="http://crohn_recursos.um.es/CrohnDisease">
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/DOID_8778"/>
+    <ns0:label xml:lang="es">Enfermedad de Crohn</ns0:label>
+    <ns0:comment xml:lang="es">Enfermedad intestinal por inflamación localizada en el intestino</ns0:comment>
+    <ns1:hasClinicalSubtype>
+      <ns1:ClinicalSubtype rdf:about="http://crohn_recursos.um.es/InflammatorySubtype">
+        <ns0:label xml:lang="es">Subtipo inflamatorio</ns0:label>
+        <ns1:hasGeneticSusceptibilityFactor>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/NOD2">
+            <rdf:type rdf:resource="http://purl.uniprot.org/core/Gene"/>
+            <ns0:seeAlso rdf:resource="http://www.ncbi.nlm.nih.gov/gene/64127"/>
+            <ns0:label>Gen NOD2</ns0:label>
+            <ns1:encodes>
+              <rdf:Description rdf:about="http://crohn_recursos.um.es/protein_NOD2">
+                <rdf:type rdf:resource="http://purl.uniprot.org/core/Protein"/>
+                <ns0:label xml:lang="en">Nucleotide-binding oligomerization domain-containing protein 2</ns0:label>
+                <ns2:length rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1040</ns2:length>
+                <ns1:participatesIn rdf:resource="http://purl.obolibrary.org/obo/GO_/0005524"/>
+                <ns1:participatesIn rdf:resource="http://purl.obolibrary.org/obo/GO_/0038187"/>
+                <ns0:seeAlso rdf:resource="http://purl.uniprot.org/core/Q9HC29"/>
+              </rdf:Description>
+            </ns1:encodes>
+
+          </rdf:Description>
+        </ns1:hasGeneticSusceptibilityFactor>
+
+        <ns1:hasGeneticSusceptibilityFactor>
+          <ns2:Gene rdf:about="http://crohn_recursos.um.es/ATG16L1">
+            <ns0:seeAlso rdf:resource="http://www.ncbi.nlm.nih.gov/gene/55054"/>
+            <ns0:label>Gen ATG16L1</ns0:label>
+            <ns1:encodes>
+              <ns2:Protein rdf:about="http://crohn_recursos.um.es/protein_ATG16L1">
+                <ns0:label xml:lang="en">Autophagy-related protein 16-1</ns0:label>
+                <ns2:length rdf:datatype="http://www.w3.org/2001/XMLSchema#int">607</ns2:length>
+                <ns1:participatesIn rdf:resource="http://purl.obolibrary.org/obo/GO_/0005515"/>
+                <ns1:participatesIn rdf:resource="http://purl.obolibrary.org/obo/GO_/0046872"/>
+                <ns0:seeAlso rdf:resource="http://purl.uniprot.org/core/Q676U5"/>
+              </ns2:Protein>
+            </ns1:encodes>
+
+          </ns2:Gene>
+        </ns1:hasGeneticSusceptibilityFactor>
+
+        <ns1:hasGeneticSusceptibilityFactor>
+          <ns2:Gene rdf:about="http://crohn_recursos.um.es/IL23R">
+            <ns0:seeAlso rdf:resource="http://www.ncbi.nlm.nih.gov/gene/149233"/>
+            <ns0:label>Gen IL23R</ns0:label>
+            <ns1:encodes rdf:resource="http://crohn_recursos.um.es/protein_IL23R"/>
+          </ns2:Gene>
+        </ns1:hasGeneticSusceptibilityFactor>
+
+        <ns1:hasGeneticSusceptibilityFactor>
+          <ns2:Gene rdf:about="http://crohn_recursos.um.es/TNFSF15">
+            <ns0:seeAlso rdf:resource="http://www.ncbi.nlm.nih.gov/gene/9966"/>
+            <ns0:label>Gen TNFSF15</ns0:label>
+            <ns1:encodes>
+              <ns2:Protein rdf:about="http://crohn_recursos.um.es/protein_TNFSF15">
+                <ns0:label xml:lang="en">Tumor necrosis factor ligand superfamily member 15</ns0:label>
+                <ns2:length rdf:datatype="http://www.w3.org/2001/XMLSchema#int">251</ns2:length>
+                <ns1:participatesIn rdf:resource="http://purl.obolibrary.org/obo/GO_/0005125"/>
+                <ns1:participatesIn rdf:resource="http://purl.obolibrary.org/obo/GO_/0008083"/>
+                <ns0:seeAlso rdf:resource="http://purl.uniprot.org/core/Q95150"/>
+              </ns2:Protein>
+            </ns1:encodes>
+
+          </ns2:Gene>
+        </ns1:hasGeneticSusceptibilityFactor>
+
+        <ns1:affectsCell rdf:resource="http://crohn_recursos.um.es/IntestinalEpithelialCells"/>
+        <ns1:affectsCell>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/TCells">
+            <rdf:type rdf:resource="http://purl.obolibrary.org/obo/CL_0000084"/>
+            <ns0:label xml:lang="es">Linfocitos T</ns0:label>
+          </rdf:Description>
+        </ns1:affectsCell>
+
+        <ns1:affectsCell rdf:resource="http://crohn_recursos.um.es/Macrophages"/>
+        <ns1:hasPhenotype>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/Diarrhea">
+            <rdf:type rdf:resource="http://hpo.jax.org/browse/term/HP:0002014"/>
+            <ns0:label xml:lang="es">diarrea</ns0:label>
+          </rdf:Description>
+        </ns1:hasPhenotype>
+
+        <ns1:hasPhenotype>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/AbdominalPain">
+            <rdf:type rdf:resource="http://hpo.jax.org/browse/term/HP:0002027"/>
+            <ns0:label xml:lang="es">dolor abdominal</ns0:label>
+          </rdf:Description>
+        </ns1:hasPhenotype>
+
+        <ns1:hasPhenotype>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/IntestinalInflammation">
+            <rdf:type rdf:resource="http://hpo.jax.org/browse/term/HP:0002586"/>
+            <ns0:label xml:lang="es">inflamación intestinal</ns0:label>
+          </rdf:Description>
+        </ns1:hasPhenotype>
+
+        <ns1:hasPhenotype>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/WeightLoss">
+            <rdf:type rdf:resource="http://hpo.jax.org/browse/term/HP:0001824"/>
+            <ns0:label xml:lang="es">pérdida de peso</ns0:label>
+          </rdf:Description>
+        </ns1:hasPhenotype>
+
+        <ns1:affectsProcess rdf:resource="http://crohn_recursos.um.es/InflammatoryResponse"/>
+        <ns1:affectsProcess rdf:resource="http://crohn_recursos.um.es/InnateImmuneAct"/>
+        <ns1:affectsProcess rdf:resource="http://crohn_recursos.um.es/TCellActivation"/>
+        <ns1:treatedWith rdf:resource="http://crohn_recursos.um.es/Infliximab"/>
+        <ns1:treatedWith rdf:resource="http://crohn_recursos.um.es/Adalimumab"/>
+        <ns1:treatedWith rdf:resource="http://crohn_recursos.um.es/Ustekinumab"/>
+        <ns1:drugMecanism>TNF inhibitor</ns1:drugMecanism>
+        <ns1:drugMecanism>IL23 inhibitor</ns1:drugMecanism>
+        <ns1:recommendationLevel>Moderated</ns1:recommendationLevel>
+        <ns1:recommendationLevel>High</ns1:recommendationLevel>
+        <ns1:recommendationLevel>No</ns1:recommendationLevel>
+      </ns1:ClinicalSubtype>
+    </ns1:hasClinicalSubtype>
+
+    <ns1:hasClinicalSubtype>
+      <ns1:ClinicalSubtype rdf:about="http://crohn_recursos.um.es/StricturingSubtype">
+        <ns0:label xml:lang="es">Subtipo estenosante</ns0:label>
+        <ns1:hasGeneticSusceptibilityFactor>
+          <ns2:Gene rdf:about="http://crohn_recursos.um.es/TGFB1">
+            <ns0:seeAlso rdf:resource="http://www.ncbi.nlm.nih.gov/gene/7040"/>
+            <ns0:label>Gen TGFB1</ns0:label>
+            <ns1:encodes>
+              <ns2:Protein rdf:about="http://crohn_recursos.um.es/protein_TGFB1">
+                <ns0:label xml:lang="en">Transforming growth factor beta-1 proprotein</ns0:label>
+                <ns2:length rdf:datatype="http://www.w3.org/2001/XMLSchema#int">390</ns2:length>
+                <ns1:participatesIn rdf:resource="http://purl.obolibrary.org/obo/GO_/0005125"/>
+                <ns1:participatesIn rdf:resource="http://purl.obolibrary.org/obo/GO_/0007179"/>
+                <ns0:seeAlso rdf:resource="http://purl.uniprot.org/core/P01137"/>
+              </ns2:Protein>
+            </ns1:encodes>
+
+          </ns2:Gene>
+        </ns1:hasGeneticSusceptibilityFactor>
+
+        <ns1:hasGeneticSusceptibilityFactor>
+          <ns2:Gene rdf:about="http://crohn_recursos.um.es/SMAD3">
+            <ns0:seeAlso rdf:resource="http://www.ncbi.nlm.nih.gov/gene/4088"/>
+            <ns0:label>Gen SMAD3</ns0:label>
+            <ns1:encodes>
+              <ns2:Protein rdf:about="http://crohn_recursos.um.es/protein_SMAD3">
+                <ns0:label xml:lang="en">Mothers against decapentaplegic homolog 3</ns0:label>
+                <ns2:length rdf:datatype="http://www.w3.org/2001/XMLSchema#int">425</ns2:length>
+                <ns1:participatesIn rdf:resource="http://purl.obolibrary.org/obo/GO_/0003700"/>
+                <ns0:seeAlso rdf:resource="http://purl.uniprot.org/core/P84022"/>
+              </ns2:Protein>
+            </ns1:encodes>
+
+          </ns2:Gene>
+        </ns1:hasGeneticSusceptibilityFactor>
+
+        <ns1:affectsCell>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/Fibroblast">
+            <rdf:type rdf:resource="http://purl.obolibrary.org/obo/CL_0000057"/>
+            <ns0:label xml:lang="es">Fibroblastos</ns0:label>
+          </rdf:Description>
+        </ns1:affectsCell>
+
+        <ns1:affectsCell>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/Myofibroblast">
+            <rdf:type rdf:resource="http://purl.obolibrary.org/obo/CL_0000186"/>
+            <ns0:label xml:lang="es">Miofibroblastos</ns0:label>
+          </rdf:Description>
+        </ns1:affectsCell>
+
+        <ns1:hasPhenotype>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/Stricture">
+            <rdf:type rdf:resource="http://hpo.jax.org/browse/term/HP:0033254"/>
+            <ns0:label xml:lang="es">Estenosis anorectal</ns0:label>
+          </rdf:Description>
+        </ns1:hasPhenotype>
+
+        <ns1:hasPhenotype>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/IntestinalObstruction">
+            <rdf:type rdf:resource="http://hpo.jax.org/browse/term/HP:0005249"/>
+            <ns0:label xml:lang="es">Obstrucción intestinal</ns0:label>
+          </rdf:Description>
+        </ns1:hasPhenotype>
+
+        <ns1:affectsProcess>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/Fibrosis">
+            <rdf:type rdf:resource="http://purl.obolibrary.org/obo/GO_/0048144"/>
+            <ns0:label xml:lang="es">Proliferacion fibroblastos</ns0:label>
+          </rdf:Description>
+        </ns1:affectsProcess>
+
+        <ns1:affectsProcess>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/ECMremodelating">
+            <rdf:type rdf:resource="http://purl.obolibrary.org/obo/GO_/0030198"/>
+            <ns0:label xml:lang="es">Remodelado de la matriz extracelular</ns0:label>
+          </rdf:Description>
+        </ns1:affectsProcess>
+
+        <ns1:treatedWith rdf:resource="http://crohn_recursos.um.es/Infliximab"/>
+        <ns1:treatedWith rdf:resource="http://crohn_recursos.um.es/Adalimumab"/>
+        <ns1:treatedWith rdf:resource="http://crohn_recursos.um.es/Ustekinumab"/>
+        <ns1:drugMecanism>TNF inhibitor</ns1:drugMecanism>
+        <ns1:drugMecanism>IL23 inhibitor</ns1:drugMecanism>
+        <ns1:recommendationLevel>No</ns1:recommendationLevel>
+      </ns1:ClinicalSubtype>
+    </ns1:hasClinicalSubtype>
+
+    <ns1:hasClinicalSubtype>
+      <ns1:ClinicalSubtype rdf:about="http://crohn_recursos.um.es/PenetratingSubtype">
+        <ns0:label xml:lang="es">Subtipo penetrante</ns0:label>
+        <ns1:hasGeneticSusceptibilityFactor>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/MMP9">
+            <ns1:encodes>
+              <ns2:Protein rdf:about="http://crohn_recursos.um.es/protein_MMP9">
+                <ns0:label xml:lang="en">Matrix metalloproteinase-9</ns0:label>
+                <ns2:length rdf:datatype="http://www.w3.org/2001/XMLSchema#int">707</ns2:length>
+                <ns1:participatesIn rdf:resource="http://purl.obolibrary.org/obo/GO_/0004222"/>
+                <ns0:seeAlso rdf:resource="http://purl.uniprot.org/core/P14780"/>
+              </ns2:Protein>
+            </ns1:encodes>
+
+          </rdf:Description>
+        </ns1:hasGeneticSusceptibilityFactor>
+
+        <ns1:hasGeneticSusceptibilityFactor>
+          <ns2:Gene rdf:about="http://crohn_recursos.um.es/TNF">
+            <ns0:seeAlso rdf:resource="http://www.ncbi.nlm.nih.gov/gene/7124"/>
+            <ns0:label>Gen TNF-alfa</ns0:label>
+            <ns1:encodes rdf:resource="http://crohn_recursos.um.es/protein_TNFalfa"/>
+          </ns2:Gene>
+        </ns1:hasGeneticSusceptibilityFactor>
+
+        <ns1:affectsCell rdf:resource="http://crohn_recursos.um.es/IntestinalEpithelialCells"/>
+        <ns1:affectsCell rdf:resource="http://crohn_recursos.um.es/Macrophages"/>
+        <ns1:affectsCell>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/Neutrophiles">
+            <rdf:type rdf:resource="http://purl.obolibrary.org/obo/CL_0000775"/>
+            <ns0:label xml:lang="es">Neutrófilos</ns0:label>
+          </rdf:Description>
+        </ns1:affectsCell>
+
+        <ns1:hasPhenotype>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/IntestinalFistula">
+            <rdf:type rdf:resource="http://hpo.jax.org/browse/term/HP:0002597"/>
+            <ns0:label xml:lang="es">fístula intestinal</ns0:label>
+          </rdf:Description>
+        </ns1:hasPhenotype>
+
+        <ns1:hasPhenotype>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/Abscess">
+            <rdf:type rdf:resource="http://hpo.jax.org/browse/term/HP:0025615"/>
+            <ns0:label xml:lang="es">Acumulación de pus en el intestino</ns0:label>
+          </rdf:Description>
+        </ns1:hasPhenotype>
+
+        <ns1:hasPhenotype>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/IntestinalPerforation">
+            <rdf:type rdf:resource="http://hpo.jax.org/browse/term/HP:0031368"/>
+            <ns0:label xml:lang="es">Perforación en intestino</ns0:label>
+          </rdf:Description>
+        </ns1:hasPhenotype>
+
+        <ns1:affectsProcess rdf:resource="http://crohn_recursos.um.es/InflammatoryResponse"/>
+        <ns1:affectsProcess>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/ECMdegradation">
+            <rdf:type rdf:resource="http://purl.obolibrary.org/obo/GO_/0010715"/>
+            <ns0:label xml:lang="es">Degradacion de la matriz extracelular</ns0:label>
+          </rdf:Description>
+        </ns1:affectsProcess>
+
+        <ns1:affectsProcess>
+          <rdf:Description rdf:about="http://crohn_recursos.um.es/CellMigration">
+            <rdf:type rdf:resource="http://purl.obolibrary.org/obo/GO_/0016477"/>
+            <ns0:label xml:lang="es">Migración celular</ns0:label>
+          </rdf:Description>
+        </ns1:affectsProcess>
+
+        <ns1:treatedWith rdf:resource="http://crohn_recursos.um.es/Infliximab"/>
+        <ns1:treatedWith rdf:resource="http://crohn_recursos.um.es/Adalimumab"/>
+        <ns1:treatedWith rdf:resource="http://crohn_recursos.um.es/Ustekinumab"/>
+        <ns1:drugMecanism>TNF inhibitor</ns1:drugMecanism>
+        <ns1:drugMecanism>IL23 inhibitor</ns1:drugMecanism>
+        <ns1:recommendationLevel>Essential</ns1:recommendationLevel>
+        <ns1:recommendationLevel>High</ns1:recommendationLevel>
+      </ns1:ClinicalSubtype>
+    </ns1:hasClinicalSubtype>
+
+  </rdf:Description>
+
+  <ns2:Gene rdf:about="http://crohn_recursos.um.es/mmp9">
+    <ns0:seeAlso rdf:resource="http://www.ncbi.nlm.nih.gov/gene/4318"/>
+    <ns0:label>Gen MMP9</ns0:label>
+  </ns2:Gene>
+
+  <ns2:Protein rdf:about="http://crohn_recursos.um.es/protein_IL23R">
+    <ns0:label xml:lang="en">Interleukin-23 receptor</ns0:label>
+    <ns2:length rdf:datatype="http://www.w3.org/2001/XMLSchema#int">629</ns2:length>
+    <ns1:participatesIn rdf:resource="http://purl.obolibrary.org/obo/GO_/0004896"/>
+    <ns1:participatesIn rdf:resource="http://purl.obolibrary.org/obo/GO_/0005126"/>
+    <ns0:seeAlso rdf:resource="http://purl.uniprot.org/core/Q5VWK5"/>
+  </ns2:Protein>
+
+  <ns2:Protein rdf:about="http://crohn_recursos.um.es/protein_TNFalfa">
+    <ns0:label xml:lang="en">Tumor necrosis factor</ns0:label>
+    <ns2:length rdf:datatype="http://www.w3.org/2001/XMLSchema#int">233</ns2:length>
+    <ns1:participatesIn rdf:resource="http://purl.obolibrary.org/obo/GO_/0005125"/>
+    <ns0:seeAlso rdf:resource="http://purl.uniprot.org/core/P01375"/>
+  </ns2:Protein>
+
+  <rdf:Description rdf:about="http://crohn_recursos.um.es/InflammatoryResponse">
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/GO_/0006954"/>
+    <ns0:label xml:lang="es">Respuesta inflamatoria</ns0:label>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://crohn_recursos.um.es/TCellActivation">
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/GO_/0042098"/>
+    <ns0:label xml:lang="es">Activación linfocitos T</ns0:label>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://crohn_recursos.um.es/InnateImmuneAct">
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/GO_/0002218"/>
+    <ns0:label xml:lang="es">Activación sistema inmune innato</ns0:label>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://crohn_recursos.um.es/IntestinalEpithelialCells">
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/CL_0002563"/>
+    <ns0:label xml:lang="es">Células epiteliales</ns0:label>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://crohn_recursos.um.es/Macrophages">
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/CL_0000235"/>
+    <ns0:label xml:lang="es">Macrófagos</ns0:label>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://crohn_recursos.um.es/Infliximab">
+    <rdf:type rdf:resource="https://www.drugbank.ca/drugs/00065"/>
+    <ns0:label xml:lang="en">Infliximab</ns0:label>
+    <ns0:comment>Anticuerpo para tratar diversas condiciones inflamatorias, entre ellas la enfermedad de Crohn</ns0:comment>
+    <ns1:drugInhibits rdf:resource="http://crohn_recursos.um.es/protein_TNFalfa"/>
+    <ns1:drugInfluences rdf:resource="http://crohn_recursos.um.es/InflammatoryResponse"/>
+    <ns1:drugInfluences rdf:resource="http://crohn_recursos.um.es/InnateImmuneAct"/>
+    <ns1:drugInfluences rdf:resource="http://crohn_recursos.um.es/TCellActivation"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://crohn_recursos.um.es/Adalimumab">
+    <rdf:type rdf:resource="https://www.drugbank.ca/drugs/00051"/>
+    <ns0:label xml:lang="en">Adalimumab</ns0:label>
+    <ns0:comment>Anticuerpo para tratar diversas condiciones inflamatorias, entre ellas la enfermedad de Crohn</ns0:comment>
+    <ns1:drugInhibits rdf:resource="http://crohn_recursos.um.es/protein_TNFalfa"/>
+    <ns1:drugInfluences rdf:resource="http://crohn_recursos.um.es/InflammatoryResponse"/>
+    <ns1:drugInfluences rdf:resource="http://crohn_recursos.um.es/InnateImmuneAct"/>
+    <ns1:drugInfluences rdf:resource="http://crohn_recursos.um.es/TCellActivation"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://crohn_recursos.um.es/Ustekinumab">
+    <rdf:type rdf:resource="https://www.drugbank.ca/drugs/05679"/>
+    <ns0:label xml:lang="en">Ustekinumab</ns0:label>
+    <ns0:comment>Anticuerpo empleado en enfermedad de Crohn por su actividad anti-IL23</ns0:comment>
+    <ns1:drugInhibits rdf:resource="http://crohn_recursos.um.es/protein_IL23R"/>
+  </rdf:Description>
+
+  <owl:Class rdf:about="http://crohn_ontologia.um.es/ClinicalSubtype">
+  </owl:Class>
+
+  <owl:ObjectProperty rdf:about="http://crohn_ontologia.um.es/hasClinicalSubtype">
+    <ns0:label xml:lang="es">Posee el subtipo clínico</ns0:label>
+    <ns0:domain rdf:resource="http://crohn_recursos.um.es/CrohnDisease"/>
+    <ns0:range rdf:resource="http://crohn_ontologia.um.es/ClinicalSubtype"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://crohn_ontologia.um.es/encodes">
+    <ns0:label xml:lang="es">Codifica</ns0:label>
+    <owl:sameAs rdf:resource="http://purl.obolibrary.org/obo/RO_0002205"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://crohn_ontologia.um.es/hasPhenotype">
+    <ns0:label xml:lang="es">Tiene fenotipo</ns0:label>
+    <owl:sameAs rdf:resource="http://purl.obolibrary.org/obo/RO_0016001"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://crohn_ontologia.um.es/participatesIn">
+    <ns0:label xml:lang="es">Participa en</ns0:label>
+    <owl:sameAs rdf:resource="http://purl.obolibrary.org/obo/RO_0000056"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://crohn_ontologia.um.es/hasGeneticSusceptibilityFactor">
+    <ns0:label xml:lang="es">Tiene factor genético de susceptbilidad a la enfermedad</ns0:label>
+    <owl:sameAs rdf:resource="http://purl.obolibrary.org/obo/RO_0004029"/>
+    <ns0:domain rdf:resource="http://crohn_ontologia.um.es/ClinicalSubtype"/>
+    <ns0:range rdf:resource="http://crohn_ontologia.um.es/Gene"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://crohn_ontologia.um.es/affectsCell">
+    <ns0:label xml:lang="es">Afecta al tipo celular</ns0:label>
+    <owl:sameAs rdf:resource="http://purl.obolibrary.org/obo/RO_0040036"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://crohn_ontologia.um.es/affectsProcess">
+    <ns0:label xml:lang="es">Afecta al proceso biológico</ns0:label>
+    <owl:sameAs rdf:resource="http://purl.obolibrary.org/obo/RO_0002566"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://crohn_ontologia.um.es/treatedWith">
+    <ns0:label xml:lang="es">Tratado con</ns0:label>
+    <owl:sameAs rdf:resource="http://purl.obolibrary.org/obo/RO_0002302"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://crohn_ontologia.um.es/drugMecanism">
+    <ns0:label xml:lang="es">Mecanismo de actuación del fármaco</ns0:label>
+    <owl:sameAs rdf:resource="http://purl.obolibrary.org/obo/RO_0002264"/>
+  </owl:ObjectProperty>
+
+  <owl:DatatypeProperty rdf:about="http://crohn_ontologia.um.es/recommendationLevel">
+    <ns0:label>Cómo de recomendado es frente al subtipo clínico</ns0:label>
+    <ns0:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <rdf:Description rdf:about="http://crohn_ontologia.um.es/drugInhibits">
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/RO_0002630"/>
+    <ns0:label>Regula negativamente la actividad de la proteína</ns0:label>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="http://crohn_ontologia.um.es/drugInfluences">
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/RO_0002211"/>
+    <ns0:label>Regula negativamente el proceso biológico</ns0:label>
+  </rdf:Description>
+
+</rdf:RDF>

@@ -1,0 +1,440 @@
+# Definición de los prefijos a emplear
+@prefix crohn_r: <http://crohn_recursos.um.es/> .
+@prefix crohn_o: <http://crohn_ontologia.um.es/> .
+
+@prefix rdfs: <http://w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> . 
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+@prefix doid: <http://purl.obolibrary.org/obo/DOID_> .
+@prefix up: <http://purl.uniprot.org/core/> .
+@prefix uniprot: <http://purl.uniprot.org/core/> .
+@prefix go: <http://purl.obolibrary.org/obo/GO_/> .
+@prefix hpo: <http://hpo.jax.org/browse/term/HP:> .
+@prefix ncbi_gene: <http://www.ncbi.nlm.nih.gov/gene/> .
+@prefix cl: <http://purl.obolibrary.org/obo/CL_> .
+@prefix ro: <http://purl.obolibrary.org/obo/RO_> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix db: <https://www.drugbank.ca/drugs/> .
+
+
+# Modelado de entidades
+
+# Enfermedad: Crohn
+crohn_r:CrohnDisease rdf:type doid:8778 ;
+    rdfs:label "Enfermedad de Crohn"@es ;
+    rdfs:comment "Enfermedad intestinal por inflamación localizada en el intestino"@es .
+
+
+# Subtipos clínicos ### NO EXISTE NINGUNA PÁGINA QUE HAGA ESTO, ASÍ QUE SE ASOCIA A UN NUEVO ONTOLOGY ??
+crohn_r:InflammatorySubtype rdf:type crohn_o:ClinicalSubtype ;
+    rdfs:label "Subtipo inflamatorio"@es .
+
+crohn_r:StricturingSubtype rdf:type crohn_o:ClinicalSubtype ;
+    rdfs:label "Subtipo estenosante"@es .
+
+crohn_r:PenetratingSubtype rdf:type crohn_o:ClinicalSubtype ;
+    rdfs:label "Subtipo penetrante"@es .
+
+
+# Genes
+
+
+# Subtipo B1
+crohn_r:NOD2 rdf:type up:Gene ;
+    rdfs:seeAlso ncbi_gene:64127 ;
+    rdfs:label "Gen NOD2" .
+
+crohn_r:ATG16L1 rdf:type up:Gene ;
+    rdfs:seeAlso ncbi_gene:55054 ;
+    rdfs:label "Gen ATG16L1" .
+
+crohn_r:TNFSF15 rdf:type up:Gene ;
+    rdfs:seeAlso ncbi_gene:9966 ;
+    rdfs:label "Gen TNFSF15" .
+
+crohn_r:IL23R rdf:type up:Gene ;
+    rdfs:seeAlso ncbi_gene:149233 ;
+    rdfs:label "Gen IL23R" .
+
+# Subtipo B2
+crohn_r:TGFB1 rdf:type up:Gene ;
+    rdfs:seeAlso ncbi_gene:7040 ;
+    rdfs:label "Gen TGFB1" .
+
+crohn_r:SMAD3 rdf:type up:Gene ;
+    rdfs:seeAlso ncbi_gene:4088 ;
+    rdfs:label "Gen SMAD3" .
+
+
+# Subtipo B3
+crohn_r:mmp9 rdf:type up:Gene ;
+    rdfs:seeAlso ncbi_gene:4318 ;
+    rdfs:label "Gen MMP9" .
+
+crohn_r:TNF rdf:type up:Gene ;
+    rdfs:seeAlso ncbi_gene:7124 ;
+    rdfs:label "Gen TNF-alfa" .
+
+
+
+
+# Proteínas
+
+
+# Subtipo B1
+crohn_r:protein_NOD2 rdf:type up:Protein ;
+    rdfs:label "Nucleotide-binding oligomerization domain-containing protein 2"@en ;
+    uniprot:length "1040"^^xsd:int ;
+    crohn_o:participatesIn go:0005524 ; #ATP-binding
+    crohn_o:participatesIn go:0038187 ; #Pattern-recognition
+    rdfs:seeAlso uniprot:Q9HC29 .
+
+crohn_r:protein_ATG16L1 rdf:type up:Protein ;
+    rdfs:label "Autophagy-related protein 16-1"@en ;
+    uniprot:length "607"^^xsd:int ;
+    crohn_o:participatesIn go:0005515 ; #Protein-binding
+    crohn_o:participatesIn go:0046872 ; #Metal Ion binding
+    rdfs:seeAlso uniprot:Q676U5 .
+
+crohn_r:protein_TNFSF15 rdf:type up:Protein ;
+    rdfs:label "Tumor necrosis factor ligand superfamily member 15"@en ;
+    uniprot:length "251"^^xsd:int ;
+    crohn_o:participatesIn go:0005125 ; #Actividad citoquina
+    crohn_o:participatesIn go:0008083; #Actividad factor de crecimiento
+    rdfs:seeAlso uniprot:Q95150 .
+    
+crohn_r:protein_IL23R rdf:type up:Protein ;
+    rdfs:label "Interleukin-23 receptor"@en ;
+    uniprot:length "629"^^xsd:int ;
+    crohn_o:participatesIn go:0004896 ; #Actividad cytokine receptor
+    crohn_o:participatesIn go:0005126 ; #Cytokine binding
+    rdfs:seeAlso uniprot:Q5VWK5 .
+
+# Subtipo B2
+crohn_r:protein_TGFB1 rdf:type up:Protein ;
+    rdfs:label "Transforming growth factor beta-1 proprotein"@en ;
+    uniprot:length "390"^^xsd:int ;
+    crohn_o:participatesIn go:0005125 ; #Actividad citoquina 
+    crohn_o:participatesIn go:0007179 ; #Transformación del receptor del factor de crecimiento beta - involucrado en señalización de la ruta
+    rdfs:seeAlso uniprot:P01137 .
+
+crohn_r:protein_SMAD3 rdf:type up:Protein ;
+    rdfs:label "Mothers against decapentaplegic homolog 3"@en ;
+    uniprot:length "425"^^xsd:int ;
+    crohn_o:participatesIn go:0003700 ; #Actividad factor de transcripción
+    rdfs:seeAlso uniprot:P84022 .
+
+# Subtipo B3
+crohn_r:protein_MMP9 rdf:type up:Protein ;
+    rdfs:label "Matrix metalloproteinase-9"@en ;
+    uniprot:length "707"^^xsd:int ;
+    crohn_o:participatesIn go:0004222 ; # Actividad metaloendopeptidasa
+    rdfs:seeAlso uniprot:P14780 .
+
+crohn_r:protein_TNFalfa rdf:type up:Protein ;
+    rdfs:label "Tumor necrosis factor"@en ;
+    uniprot:length "233"^^xsd:int ;
+    crohn_o:participatesIn go:0005125 ; #Actividad citoquina 
+    rdfs:seeAlso uniprot:P01375 .
+
+
+
+# Fenotipos (HPO)
+crohn_r:Diarrhea rdf:type hpo:0002014 ;
+    rdfs:label "diarrea"@es .
+
+crohn_r:AbdominalPain rdf:type hpo:0002027 ;
+    rdfs:label "dolor abdominal"@es .
+
+crohn_r:IntestinalInflammation rdf:type hpo:0002586 ;
+    rdfs:label "inflamación intestinal"@es .
+
+crohn_r:IntestinalFistula rdf:type hpo:0002597 ;
+    rdfs:label "fístula intestinal"@es .
+
+crohn_r:WeightLoss rdf:type hpo:0001824 ;
+    rdfs:label "pérdida de peso"@es .
+
+crohn_r:Abscess rdf:type hpo:0025615 ;
+    rdfs:label "Acumulación de pus en el intestino"@es .
+
+crohn_r:IntestinalPerforation rdf:type hpo:0031368 ;
+    rdfs:label "Perforación en intestino"@es .
+
+crohn_r:IntestinalObstruction rdf:type hpo:0005249 ;
+    rdfs:label "Obstrucción intestinal"@es .
+
+crohn_r:Stricture rdf:type hpo:0033254 ;
+    rdfs:label "Estenosis anorectal"@es .
+
+
+# Procesos biológicos
+crohn_r:InflammatoryResponse rdf:type go:0006954 ;
+    rdfs:label "Respuesta inflamatoria"@es .
+    
+crohn_r:TCellActivation rdf:type go:0042098 ;
+    rdfs:label "Activación linfocitos T"@es .
+
+crohn_r:InnateImmuneAct rdf:type go:0002218 ;
+    rdfs:label "Activación sistema inmune innato"@es .
+    
+crohn_r:Fibrosis rdf:type go:0048144 ;
+    rdfs:label "Proliferacion fibroblastos"@es .
+    
+crohn_r:ECMremodelating rdf:type go:0030198 ;
+    rdfs:label "Remodelado de la matriz extracelular"@es .
+    
+crohn_r:ECMdegradation rdf:type go:0010715 ;
+    rdfs:label "Degradacion de la matriz extracelular"@es .
+    
+crohn_r:CellMigration rdf:type go:0016477 ;
+    rdfs:label "Migración celular"@es .
+
+
+# Cell type
+crohn_r:IntestinalEpithelialCells rdf:type cl:0002563 ;
+    rdfs:label "Células epiteliales"@es .
+
+crohn_r:Macrophages rdf:type cl:0000235 ;
+    rdfs:label "Macrófagos"@es .
+
+crohn_r:TCells rdf:type cl:0000084 ;
+    rdfs:label "Linfocitos T"@es .
+
+crohn_r:Fibroblast rdf:type cl:0000057 ;
+    rdfs:label "Fibroblastos"@es .
+
+crohn_r:Neutrophiles rdf:type cl:0000775 ;
+    rdfs:label "Neutrófilos"@es .
+
+crohn_r:Myofibroblast rdf:type cl:0000186 ;
+    rdfs:label "Miofibroblastos"@es .
+
+
+# Fármacos
+crohn_r:Infliximab rdf:type db:00065 ;
+    rdfs:label "Infliximab"@en ;
+    rdfs:comment "Anticuerpo para tratar diversas condiciones inflamatorias, entre ellas la enfermedad de Crohn" .
+
+crohn_r:Adalimumab rdf:type db:00051 ;
+    rdfs:label "Adalimumab"@en ;
+    rdfs:comment "Anticuerpo para tratar diversas condiciones inflamatorias, entre ellas la enfermedad de Crohn" .
+
+crohn_r:Ustekinumab rdf:type db:05679;
+    rdfs:label "Ustekinumab"@en ;
+    rdfs:comment "Anticuerpo empleado en enfermedad de Crohn por su actividad anti-IL23" .
+
+
+
+# DEFINICIÓN ONTOLOGÍAS / PREDICADOS (crohn_o)
+
+# Definición del tipo "ClinicalSubtype"
+crohn_o:ClinicalSubtype rdf:type owl:Class .
+
+# Posee el subtipo clínico
+crohn_o:hasClinicalSubtype rdf:type owl:ObjectProperty ;
+    rdfs:label "Posee el subtipo clínico"@es ;
+    rdfs:domain crohn_r:CrohnDisease ;
+    rdfs:range crohn_o:ClinicalSubtype .
+
+# Codifica la proteína
+crohn_o:encodes rdf:type owl:ObjectProperty ;
+    rdfs:label "Codifica"@es ;
+    owl:sameAs ro:0002205 .
+
+# Tiene fenotipo (entendido como síntomas)
+crohn_o:hasPhenotype rdf:type owl:ObjectProperty ;
+    rdfs:label "Tiene fenotipo"@es ;
+    owl:sameAs ro:0016001 .
+
+# La proteína participa en
+crohn_o:participatesIn rdf:type owl:ObjectProperty ;
+    rdfs:label "Participa en"@es ;
+    owl:sameAs ro:0000056 .
+
+# Altera el gen (mutación)
+crohn_o:hasGeneticSusceptibilityFactor rdf:type owl:ObjectProperty ;
+    rdfs:label "Tiene factor genético de susceptbilidad a la enfermedad"@es ;
+    owl:sameAs ro:0004029 ;
+    rdfs:domain crohn_o:ClinicalSubtype ;
+    rdfs:range crohn_o:Gene .
+
+# Results in changes to anatomical or cellular structure
+crohn_o:affectsCell rdf:type owl:ObjectProperty ;
+    rdfs:label "Afecta al tipo celular"@es ;
+    owl:sameAs ro:0040036 .
+
+# (un subtipo clínico) Afecta al proceso (causally influences)
+crohn_o:affectsProcess rdf:type owl:ObjectProperty ;
+    rdfs:label "Afecta al proceso biológico"@es ;
+    owl:sameAs ro:0002566 .
+
+# Tratada con 
+crohn_o:treatedWith rdf:type owl:ObjectProperty ;
+    rdfs:label "Tratado con"@es ;
+    owl:sameAs ro:0002302 .
+
+# Mecanismo de actuación del farmaco
+crohn_o:drugMecanism rdf:type owl:ObjectProperty ;
+    rdfs:label "Mecanismo de actuación del fármaco"@es ;
+    owl:sameAs ro:0002264 .
+
+# Recomendación de fármaco frente a un subtipo
+crohn_o:recommendationLevel rdf:type owl:DatatypeProperty ;
+    rdfs:label "Cómo de recomendado es frente al subtipo clínico" ;
+    rdfs:range xsd:string .
+
+# Diana MOLECULAR de Fármacos 
+crohn_o:drugInhibits rdf:type ro:0002630 ;
+    rdfs:label "Regula negativamente la actividad de la proteína" .
+
+# El fármaco actúa sobre el proceso biológico
+crohn_o:drugInfluences rdf:type ro:0002211 ;
+    rdfs:label "Regula negativamente el proceso biológico" .
+
+
+# DEFINIR TRIPLETAS 
+
+# Definir los subtipos clínicos
+crohn_r:CrohnDisease crohn_o:hasClinicalSubtype crohn_r:InflammatorySubtype .
+crohn_r:CrohnDisease crohn_o:hasClinicalSubtype crohn_r:StricturingSubtype .
+crohn_r:CrohnDisease crohn_o:hasClinicalSubtype crohn_r:PenetratingSubtype .
+
+
+# SUBTIPO B1
+# Relación B1 con genes 
+crohn_r:InflammatorySubtype crohn_o:hasGeneticSusceptibilityFactor crohn_r:NOD2 .
+crohn_r:InflammatorySubtype crohn_o:hasGeneticSusceptibilityFactor crohn_r:ATG16L1 .
+crohn_r:InflammatorySubtype crohn_o:hasGeneticSusceptibilityFactor crohn_r:IL23R .
+crohn_r:InflammatorySubtype crohn_o:hasGeneticSusceptibilityFactor crohn_r:TNFSF15 .
+
+# Los genes codifican la proteína
+crohn_r:NOD2 crohn_o:encodes crohn_r:protein_NOD2 .
+crohn_r:ATG16L1 crohn_o:encodes crohn_r:protein_ATG16L1 .
+crohn_r:IL23R crohn_o:encodes crohn_r:protein_IL23R .
+crohn_r:TNFSF15 crohn_o:encodes crohn_r:protein_TNFSF15 .
+
+# Principales células afectadas
+crohn_r:InflammatorySubtype crohn_o:affectsCell crohn_r:IntestinalEpithelialCells .
+crohn_r:InflammatorySubtype crohn_o:affectsCell crohn_r:TCells .
+crohn_r:InflammatorySubtype crohn_o:affectsCell crohn_r:Macrophages .
+
+# Fenotipo que provoca
+crohn_r:InflammatorySubtype crohn_o:hasPhenotype crohn_r:Diarrhea .
+crohn_r:InflammatorySubtype crohn_o:hasPhenotype crohn_r:AbdominalPain .
+crohn_r:InflammatorySubtype crohn_o:hasPhenotype crohn_r:IntestinalInflammation .
+crohn_r:InflammatorySubtype crohn_o:hasPhenotype crohn_r:WeightLoss .
+
+# Afecta a los procesos biológicos
+crohn_r:InflammatorySubtype crohn_o:affectsProcess crohn_r:InflammatoryResponse .
+crohn_r:InflammatorySubtype crohn_o:affectsProcess crohn_r:InnateImmuneAct .
+crohn_r:InflammatorySubtype crohn_o:affectsProcess crohn_r:TCellActivation .
+
+# Fármacos
+crohn_r:InflammatorySubtype crohn_o:treatedWith crohn_r:Infliximab ;
+    crohn_o:drugMecanism "TNF inhibitor" ;
+    crohn_o:recommendationLevel "Moderated" .
+
+crohn_r:InflammatorySubtype crohn_o:treatedWith crohn_r:Adalimumab ;
+    crohn_o:drugMecanism "TNF inhibitor" ;
+    crohn_o:recommendationLevel "High" .
+
+crohn_r:InflammatorySubtype crohn_o:treatedWith crohn_r:Ustekinumab ;
+    crohn_o:drugMecanism "IL23 inhibitor" ;
+    crohn_o:recommendationLevel "No" .
+
+
+
+
+# SUBTIPO B2
+# Relación B2 con genes
+crohn_r:StricturingSubtype crohn_o:hasGeneticSusceptibilityFactor crohn_r:TGFB1 .
+crohn_r:StricturingSubtype crohn_o:hasGeneticSusceptibilityFactor crohn_r:SMAD3 .
+
+# Los genes codifican la proteína
+crohn_r:TGFB1 crohn_o:encodes crohn_r:protein_TGFB1 .
+crohn_r:SMAD3 crohn_o:encodes crohn_r:protein_SMAD3 .
+
+# Principales células afectadas
+crohn_r:StricturingSubtype crohn_o:affectsCell crohn_r:Fibroblast .
+crohn_r:StricturingSubtype crohn_o:affectsCell crohn_r:Myofibroblast .
+
+# Fenotipo que provoca
+crohn_r:StricturingSubtype crohn_o:hasPhenotype crohn_r:Stricture .
+crohn_r:StricturingSubtype crohn_o:hasPhenotype crohn_r:IntestinalObstruction .
+
+# Afecta al proceso biológico
+crohn_r:StricturingSubtype crohn_o:affectsProcess crohn_r:Fibrosis .
+crohn_r:StricturingSubtype crohn_o:affectsProcess crohn_r:ECMremodelating .
+
+# Fármacos
+crohn_r:StricturingSubtype crohn_o:treatedWith crohn_r:Infliximab ;
+    crohn_o:drugMecanism "TNF inhibitor" ;
+    crohn_o:recommendationLevel "No" .
+
+crohn_r:StricturingSubtype crohn_o:treatedWith crohn_r:Adalimumab ;
+    crohn_o:drugMecanism "TNF inhibitor" ;
+    crohn_o:recommendationLevel "No" .
+
+crohn_r:StricturingSubtype crohn_o:treatedWith crohn_r:Ustekinumab ;
+    crohn_o:drugMecanism "IL23 inhibitor" ;
+    crohn_o:recommendationLevel "No" .
+
+
+
+
+# SUBTIPO B3
+# Genes relacionados con B3
+crohn_r:PenetratingSubtype crohn_o:hasGeneticSusceptibilityFactor crohn_r:MMP9 .
+crohn_r:PenetratingSubtype crohn_o:hasGeneticSusceptibilityFactor crohn_r:TNF .
+
+# Los genes codifican la proteína
+crohn_r:MMP9 crohn_o:encodes crohn_r:protein_MMP9 .
+crohn_r:TNF crohn_o:encodes crohn_r:protein_TNFalfa .
+
+# Principales células afectadas
+crohn_r:PenetratingSubtype crohn_o:affectsCell crohn_r:IntestinalEpithelialCells .
+crohn_r:PenetratingSubtype crohn_o:affectsCell crohn_r:Macrophages .
+crohn_r:PenetratingSubtype crohn_o:affectsCell crohn_r:Neutrophiles .
+
+# Fenotipo que provoca
+crohn_r:PenetratingSubtype crohn_o:hasPhenotype crohn_r:IntestinalFistula .
+crohn_r:PenetratingSubtype crohn_o:hasPhenotype crohn_r:Abscess .
+crohn_r:PenetratingSubtype crohn_o:hasPhenotype crohn_r:IntestinalPerforation .
+
+# Afecta al proceso biológico
+crohn_r:PenetratingSubtype crohn_o:affectsProcess crohn_r:InflammatoryResponse .
+crohn_r:PenetratingSubtype crohn_o:affectsProcess crohn_r:ECMdegradation .
+crohn_r:PenetratingSubtype crohn_o:affectsProcess crohn_r:CellMigration .
+
+# Fármacos
+crohn_r:PenetratingSubtype crohn_o:treatedWith crohn_r:Infliximab ;
+    crohn_o:drugMecanism "TNF inhibitor" ;
+    crohn_o:recommendationLevel "Essential" .
+
+crohn_r:PenetratingSubtype crohn_o:treatedWith crohn_r:Adalimumab ;
+    crohn_o:drugMecanism "TNF inhibitor" ;
+    crohn_o:recommendationLevel "Essential" .
+
+crohn_r:PenetratingSubtype crohn_o:treatedWith crohn_r:Ustekinumab ;
+    crohn_o:drugMecanism "IL23 inhibitor" ;
+    crohn_o:recommendationLevel "High" .
+
+
+
+# Fármaco actúa sobre la diana molecular
+crohn_r:Infliximab crohn_o:drugInhibits crohn_r:protein_TNFalfa .
+crohn_r:Adalimumab crohn_o:drugInhibits crohn_r:protein_TNFalfa .
+crohn_r:Ustekinumab crohn_o:drugInhibits crohn_r:protein_IL23R .
+
+# Fármaco actúa sobre los procesos biologicos
+crohn_r:Infliximab crohn_o:drugInfluences crohn_r:InflammatoryResponse .
+crohn_r:Infliximab crohn_o:drugInfluences crohn_r:InnateImmuneAct .
+crohn_r:Infliximab crohn_o:drugInfluences crohn_r:TCellActivation .
+
+
+crohn_r:Adalimumab crohn_o:drugInfluences crohn_r:InflammatoryResponse .
+crohn_r:Adalimumab crohn_o:drugInfluences crohn_r:InnateImmuneAct .
+crohn_r:Adalimumab crohn_o:drugInfluences crohn_r:TCellActivation .
